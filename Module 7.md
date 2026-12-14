@@ -43,7 +43,8 @@ int main()
 
     return 0;
 }
-Output: image
+Output: <img width="930" height="361" alt="image" src="https://github.com/user-attachments/assets/37f40c75-31bc-4081-bbb0-9c691bccd66f" />
+
 
 Result: Thus, the program is verified successfully.
 
@@ -88,7 +89,8 @@ int main()
 
     return 0;
 }
-Output: image
+Output: <img width="1092" height="481" alt="image" src="https://github.com/user-attachments/assets/556496c5-2a0f-49c0-9e1c-3bbf59dc7377" />
+
 
 Result: Thus, the program is verified successfully
 
@@ -141,7 +143,8 @@ int main()
 
     return 0;
 }
-Output:
+Output:<img width="1147" height="342" alt="image" src="https://github.com/user-attachments/assets/f4d483d7-85e9-4918-9259-e8cc9a298663" />
+
 
 image
 Result: Thus, the program is verified successfully
@@ -202,7 +205,7 @@ int main()
 
     return 0;
 }
-Output: image
+Output: <img width="1917" height="993" alt="image" src="https://github.com/user-attachments/assets/653488b2-f55e-4b76-bd6d-f61d2ee182c6" />
 
 Result: Thus, the program is verified successfully
 
@@ -292,7 +295,8 @@ int main()
     return 0;
 }
 
-Output:
+Output:<img width="1088" height="367" alt="image" src="https://github.com/user-attachments/assets/923b7482-d757-4cf7-b252-e8d132f280ba" />
+
 
 image
 Result: Thus, the program is verified successfully
